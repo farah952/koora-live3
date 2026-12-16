@@ -1,75 +1,45 @@
-"matches": [
+{
+  "matches": [
     {
-      "kickoff": "2026-12-16T16:00:00Z",
+      "kickoff": "2026-12-16T17:30:00Z",
       "home": {
-        "name": "الاتحاد السكندري",
-        "logo": "ات"
+        "name": "سندرلاند",
+        "logo": "سن"
       },
       "away": {
-        "name": "القناة",
-        "logo": "قن"
+        "name": "كريستال بالاس",
+        "logo": "كب"
       },
-      "channel": "ON Sport 1",
-      "watchUrl": "https://kooorasir.blogspot.com/2026/12/1-m3u8-2-3-0-loadstreambuttons0.html",
+      "channel": "SHA PA",
+      "watchUrl": "https://shahid.mbc.net/ar/sports",
       "score": null
     },
     {
-      "kickoff": "2026-12-16T16:00:00Z",
+      "kickoff": "2026-12-16T18:00:00Z",
       "home": {
-        "name": "سيراميكا كليوباترا",
-        "logo": "سر"
+        "name": "فيورنتينا",
+        "logo": "في"
       },
       "away": {
-        "name": "وادي دجلة",
-        "logo": "ود"
+        "name": "نابولي",
+        "logo": "نا"
       },
-      "channel": "ON Sport Max",
-      "watchUrl": "https://www.onsport.tv/",
+      "channel": "SHA PA",
+      "watchUrl": "https://shahid.mbc.net/ar/sports",
       "score": null
     },
     {
-      "kickoff": "2026-12-16T13:00:00Z",
+      "kickoff": "2026-12-16T18:00:00Z",
       "home": {
-        "name": "أبو قير للأسمدة",
-        "logo": "اب"
+        "name": "بورنموث",
+        "logo": "بو"
       },
       "away": {
-        "name": "الجونة",
-        "logo": "جو"
+        "name": "ليفربول",
+        "logo": "لي"
       },
-      "channel": "ON Sport",
-      "watchUrl": "https://kooorasir.blogspot.com/2026/12/1-m3u8-2-3-0-loadstreambuttons0.html",
-      "score": [
-        0,
-        0
-      ]
-    },
-    {
-      "kickoff": "2026-12-16T19:00:00Z",
-      "home": {
-        "name": "برشلونة",
-        "logo": "بر"
-      },
-      "away": {
-        "name": "ريال سرقسطة",
-        "logo": "رس"
-      },
-      "channel": "Shahid VIP",
-      "watchUrl": "https://kooorasir.blogspot.com/2026/12/1-m3u8-2-3-0-loadstreambuttons0.html",
-      "score": null
-    },
-    {
-      "kickoff": "2026-12-16T19:00:00Z",
-      "home": {
-        "name": "إشبيلية",
-        "logo": "إش"
-      },
-      "away": {
-        "name": "كارناتاكا",
-        "logo": "كر"
-      },
-      "channel": "Shahid VIP",
-      "watchUrl": "https://kooorasir.blogspot.com/2026/12/1-m3u8-2-3-0-loadstreambuttons0.html",
+      "channel": "SHA PA",
+      "watchUrl": "https://shahid.mbc.net/ar/sports",
       "score": null
     }
   ]
