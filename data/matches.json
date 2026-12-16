@@ -1,0 +1,46 @@
+{
+  "matches": [
+    {
+      "kickoff": "2026-12-16T17:30:00Z",
+      "home": {
+        "name": "سندرلاند",
+        "logo": "سن"
+      },
+      "away": {
+        "name": "كريستال بالاس",
+        "logo": "كب"
+      },
+      "channel": "SHA PA",
+      "watchUrl": "https://shahid.mbc.net/ar/sports",
+      "score": null
+    },
+    {
+      "kickoff": "2026-12-16T18:00:00Z",
+      "home": {
+        "name": "فيورنتينا",
+        "logo": "في"
+      },
+      "away": {
+        "name": "نابولي",
+        "logo": "نا"
+      },
+      "channel": "SHA PA",
+      "watchUrl": "https://shahid.mbc.net/ar/sports",
+      "score": null
+    },
+    {
+      "kickoff": "2026-12-16T18:00:00Z",
+      "home": {
+        "name": "بورنموث",
+        "logo": "بو"
+      },
+      "away": {
+        "name": "ليفربول",
+        "logo": "لي"
+      },
+      "channel": "SHA PA",
+      "watchUrl": "https://shahid.mbc.net/ar/sports",
+      "score": null
+    }
+  ]
+}
